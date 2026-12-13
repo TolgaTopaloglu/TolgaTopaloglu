@@ -6,10 +6,10 @@
   <a href="https://github.com/TolgaTopaloglu"><img src="https://img.shields.io/badge/GitHub-TolgaTopaloglu-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
 </p>
 
-🇹🇷 Uçtan uca ML projeleri geliştiriyorum: veri analizi, model eğitimi, FastAPI ile yayına alma.<br>
-🇬🇧 I build end-to-end ML projects: data analysis, model training, deployment with FastAPI.
+🇹🇷 Uçtan uca makine öğrenmesi ve derin öğrenme projeleri geliştiriyorum: veri analizi, model eğitimi, FastAPI ile yayına alma.<br>
+🇬🇧 I build end-to-end machine learning and deep learning projects: data analysis, model training, deployment with FastAPI.
 
-**🔭 İlgi alanları / Interests:** Computer Vision · Object Detection · Turkish NLP · MLOps
+**🔭 İlgi alanları / Interests:** Deep Learning · Computer Vision · Object Detection · Turkish NLP · MLOps
 
 ## 🛠️ Tech Stack
 
