@@ -1,5 +1,5 @@
 ﻿<h1 align="center">Merhaba, ben Tolga 👋</h1>
-<p align="center"><b>Machine Learning · Deep Learning · Computer Vision</b></p>
+<p align="center"><b>Machine Learning · Deep Learning · Data Science</b></p>
 
 <p align="center">
   <a href="https://huggingface.co/TolgaTopaloglu"><img src="https://img.shields.io/badge/Hugging%20Face-TolgaTopaloglu-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
@@ -10,7 +10,7 @@
 🇹🇷 Uçtan uca makine öğrenmesi ve derin öğrenme projeleri geliştiriyorum: veri analizi, model eğitimi, FastAPI ile yayına alma.<br>
 🇬🇧 I build end-to-end machine learning and deep learning projects: data analysis, model training, deployment with FastAPI.
 
-**🔭 İlgi alanları / Interests:** Deep Learning · Computer Vision · Object Detection · Turkish NLP · MLOps
+**🔭 İlgi alanları / Interests:** Machine Learning · Deep Learning · Turkish NLP · MLOps · Computer Vision
 
 ## 🛠️ Tech Stack
 
@@ -33,7 +33,7 @@
 | Proje | Açıklama |
 |---|---|
 | 🚗 [Car_Price_Predictor](https://github.com/TolgaTopaloglu/Car_Price_Predictor) | Araç fiyat tahmini + FastAPI (R² %98.3) |
-| 🚦 [Sign-Detection](https://github.com/TolgaTopaloglu/Sign-Detection) | YOLO11 ile tabela tespiti · [🤗 model](https://huggingface.co/TolgaTopaloglu/TabelaTanima) |
 | 🛰️ [deep-learning-projects](https://github.com/TolgaTopaloglu/deep-learning-projects) | PyTorch, EuroSAT ResNet18 (%95.7) |
 | 📱 [Turkish-SMS-Spam-Detection](https://github.com/TolgaTopaloglu/Turkish-SMS-Spam-Detection) | Türkçe NLP + MLflow |
+| 🚦 [Sign-Detection](https://github.com/TolgaTopaloglu/Sign-Detection) | YOLO11 ile tabela tespiti · [🤗 model](https://huggingface.co/TolgaTopaloglu/TabelaTanima) |
 | 🎨 [Unobvious](https://github.com/TolgaTopaloglu/Unobvious) | Claude Code tasarım eklentisi |
