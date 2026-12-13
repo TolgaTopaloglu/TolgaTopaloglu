@@ -3,6 +3,7 @@
 
 <p align="center">
   <a href="https://huggingface.co/TolgaTopaloglu"><img src="https://img.shields.io/badge/Hugging%20Face-TolgaTopaloglu-FFD21E?style=for-the-badge&logo=huggingface&logoColor=black" alt="Hugging Face"></a>
+  <a href="https://www.linkedin.com/in/tolga-topalo%C4%9Flu/"><img src="https://img.shields.io/badge/LinkedIn-Tolga%20Topalo%C4%9Flu-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
   <a href="https://github.com/TolgaTopaloglu"><img src="https://img.shields.io/badge/GitHub-TolgaTopaloglu-181717?style=for-the-badge&logo=github" alt="GitHub"></a>
 </p>
 
